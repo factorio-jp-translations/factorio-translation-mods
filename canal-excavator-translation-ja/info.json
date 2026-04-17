@@ -1,0 +1,12 @@
+{
+  "name": "canal-excavator-translation-ja",
+  "version": "1.13.3",
+  "title": "Canal Excavator - Japanese Translation",
+  "author": "Yui-dawn",
+  "description": "「{name}」の日本語翻訳MODです。要望などはHomepageへどうぞ。",
+  "factorio_version": "2.0",
+  "dependencies": [
+    "canal-excavator >= 1.13.3"
+  ],
+  "homepage": "https://github.com/factorio-jp-translations"
+}
